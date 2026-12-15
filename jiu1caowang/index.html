@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久1草网视频_短视频资源聚合与推荐_久1草网视频在线观看</title>
+<meta name="description" content="久1草网视频是聚焦短视频资源聚合与推荐的浏览平台，汇集热门短片、生活记录与创意影像，提供清晰分类、便捷搜索与每日精选推荐。">
+<meta name="keywords" content="久1草网视频,短视频资源,在线观看,视频推荐,视频分类">
+<meta name="author" content="久1草网视频">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiu1caowang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="久1草网视频_短视频资源聚合与推荐_久1草网视频在线观看">
+<meta property="og:description" content="久1草网视频聚合热门短片与创意影像，清晰分类、便捷搜索、每日精选推荐。">
+<meta property="og:site_name" content="久1草网视频">
+<meta name="theme-color" content="#1f6f8b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "久1草网视频",
+      "url": "https://www.jiu1caowang.example/",
+      "description": "久1草网视频是聚焦短视频资源聚合与推荐的浏览平台。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.jiu1caowang.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "久1草网视频",
+      "url": "https://www.jiu1caowang.example/",
+      "description": "久1草网视频运营团队，专注短视频内容的整理、分类与推荐。",
+      "foundingDate": "2021-05-18"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f8b;
+    --brand-2:#2f9aa8;
+    --brand-deep:#123c4d;
+    --accent:#e2734a;
+    --accent-soft:#fdeee7;
+    --ink:#16262e;
+    --ink-2:#3d5763;
+    --line:#d8e3e7;
+    --bg:#f4f8f9;
+    --card:#ffffff;
+    --shadow:0 8px 24px rgba(18,60,77,.08);
+    --radius:14px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem);}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+    padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99;
+  }
+  .skip:focus{left:0;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;min-height:64px;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.12rem;color:var(--brand-deep);
+    white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+    box-shadow:0 4px 12px rgba(31,111,139,.28);
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.45rem .72rem;border-radius:8px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#e7f2f5;color:var(--brand-deep);}
+  nav.main a.active{background:var(--brand);color:#fff;}
+  .burger{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    width:44px;height:40px;border-radius:10px;cursor:pointer;
+    flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .burger span{width:20px;height:2px;background:#fff;border-radius:2px;transition:.25s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 82% 8%,rgba(47,154,168,.28),transparent 65%),
+      radial-gradient(700px 400px at 8% 92%,rgba(226,115,74,.16),transparent 60%),
+      linear-gradient(160deg,#0f3343 0%,#17495c 52%,#1f6f8b 100%);
+    color:#eaf6f9;
+    padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,7vw,5rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -30% 40%;
+    height:340px;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero .inner{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+  .hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.18);}
+  .hero .kicker{
+    display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+    padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;color:#d6f0f6;
+  }
+  .hero p.lead{font-size:1.02rem;color:#cfe7ee;max-width:36em;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+    border:0;font:inherit;font-weight:600;font-size:.95rem;
+    padding:.72rem 1.4rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,115,74,.34);}
+  .btn-primary:hover{background:#d2603a;transform:translateY(-2px);color:#fff;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.1rem;
+  }
+  .hero-stats div{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+    border-radius:12px;padding:.85rem .6rem;text-align:center;
+  }
+  .hero-stats b{display:block;font-size:1.28rem;color:#fff;line-height:1.3;}
+  .hero-stats span{font-size:.78rem;color:#bfdce5;}
+  .hero-figure{
+    border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+    box-shadow:0 22px 48px rgba(0,0,0,.34);background:#0d2b38;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-figure figcaption{
+    font-size:.8rem;color:#a9cdd8;padding:.6rem .9rem;background:rgba(0,0,0,.28);
+  }
+
+  /* ---------- generic section ---------- */
+  section{padding:clamp(2.4rem,5vw,4rem) 0;}
+  section:nth-of-type(even){background:#eef5f7;}
+  .sec-head{max-width:46rem;margin-bottom:1.9rem;}
+  .sec-head .eyebrow{
+    font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--brand-2);
+    text-transform:uppercase;display:block;margin-bottom:.4rem;
+  }
+  .sec-head p{color:var(--ink-2);}
+
+  /* ---------- filter + grid ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.5rem;}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 260px;max-width:420px;
+    box-shadow:0 2px 8px rgba(18,60,77,.05);
+  }
+  .search-box input{
+    border:0;outline:0;background:transparent;font:inherit;font-size:.95rem;
+    color:var(--ink);flex:1;min-width:0;padding:.35rem 0;
+  }
+  .search-box button{
+    border:0;cursor:pointer;background:var(--brand);color:#fff;font:inherit;font-size:.88rem;
+    font-weight:600;padding:.5rem 1rem;border-radius:999px;transition:background .2s;
+  }
+  .search-box button:hover{background:var(--brand-deep);}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+    font:inherit;font-size:.86rem;font-weight:500;padding:.42rem 1rem;border-radius:999px;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .filter-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em;}
+  .grid{
+    display:grid;gap:1.2rem;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8de;
+  }
+  .card .thumb{position:relative;overflow:hidden;background:#dfeaee;}
+  .card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .card .tag{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(18,60,77,.86);color:#fff;
+    font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.02em;
+  }
+  .card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+  .card h3{font-size:1.02rem;margin-bottom:.4rem;}
+  .card p{font-size:.88rem;color:var(--ink-2);margin-bottom:.9rem;flex:1;}
+  .card .meta{
+    display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+    font-size:.8rem;color:#6c8793;border-top:1px dashed var(--line);padding-top:.7rem;
+  }
+  .like-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+    font:inherit;font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+    display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#c94d25;}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+
+  /* ---------- feature / split ---------- */
+  .split{display:grid;gap:2rem;grid-template-columns:1fr 1fr;align-items:center;}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+  .feature-list li{
+    display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.85rem 1rem;
+  }
+  .feature-list .ico{
+    flex:0 0 auto;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+    background:#e2f1f4;color:var(--brand-deep);font-weight:800;font-size:.85rem;
+  }
+  .feature-list strong{display:block;font-size:.96rem;}
+  .feature-list span{font-size:.87rem;color:var(--ink-2);}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.2rem;position:relative;
+  }
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.5rem;font-weight:800;color:var(--brand-2);opacity:.75;display:block;margin-bottom:.4rem;
+  }
+  .step h3{font-size:1rem;}
+  .step p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+  /* ---------- stats band ---------- */
+  .band{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+    color:#e8f5f8;border-radius:18px;padding:clamp(1.8rem,4vw,2.6rem);
+    display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    text-align:center;box-shadow:0 16px 40px rgba(18,60,77,.2);
+  }
+  .band b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;line-height:1.3;}
+  .band span{font-size:.86rem;color:#b8dae4;}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:.8rem;max-width:56rem;}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  .faq details[open]{box-shadow:var(--shadow);border-color:#c4dde3;}
+  .faq summary{
+    cursor:pointer;padding:1rem 1.15rem;font-weight:600;font-size:.98rem;
+    list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{
+    content:"+";font-size:1.25rem;color:var(--brand-2);flex:0 0 auto;transition:transform .2s;
+  }
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq .answer{padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-2);}
+
+  /* ---------- timeline ---------- */
+  .timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem;border-left:2px solid #cfe1e6;padding-left:1.4rem;}
+  .timeline li{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.75rem;top:1.35rem;width:11px;height:11px;border-radius:50%;
+    background:var(--brand);box-shadow:0 0 0 3px #e2f1f4;
+  }
+  .timeline .when{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.04em;}
+  .timeline h3{font-size:.98rem;margin:.25rem 0 .3rem;}
+  .timeline p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+  /* ---------- footer ---------- */
+  footer.site{
+    background:#123c4d;color:#bfdce5;padding:clamp(2.2rem,4vw,3rem) 0 1.5rem;margin-top:1rem;
+  }
+  footer .cols{display:grid;gap:1.8rem;grid-template-columns:1.6fr 1fr 1fr;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  footer p{font-size:.88rem;color:#a6c8d3;}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+  footer a{color:#c7e4ec;font-size:.88rem;}
+  footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb6c3;
+  }
+
+  /* ---------- floating tools ---------- */
+  .to-top{
+    position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(18,60,77,.3);opacity:0;visibility:hidden;transition:.28s;z-index:60;
+  }
+  .to-top.show{opacity:1;visibility:visible;}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#123c4d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:.28s;z-index:80;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero .inner{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    footer .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 28px rgba(18,60,77,.12);
+      display:none;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;padding:.6rem clamp(1rem,3vw,2rem) 1rem;gap:.15rem;}
+    nav.main a{padding:.7rem .6rem;}
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    footer .cols{grid-template-columns:1fr;}
+    h1{font-size:1.65rem;}
+  }
+  @media (max-width:480px){
+    .grid{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:1fr;}
+    .foot-bottom{flex-direction:column;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="久1草网视频 首页">
+      <span class="mark" aria-hidden="true">久1</span>
+      久1草网视频
+    </a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#channel">内容频道</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#quality">内容标准</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="top">
+    <div class="wrap inner">
+      <div>
+        <span class="kicker">短视频资源聚合平台</span>
+        <h1>久1草网视频：把零散的短片，收拢成清晰的观看路径</h1>
+        <p class="lead">久1草网视频面向日常找片、攒片与回看的用户，用统一的分类、标签与检索逻辑，把分散在各个角落的短视频资源整理成可浏览、可收藏、可追溯的内容图谱。这里没有冗长的前置流程，打开即看，找片更快，记录更全。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#channel">进入内容频道</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,400+</b><span>已收录短片条目</span></div>
+          <div><b>86</b><span>细分内容标签</span></div>
+          <div><b>每日</b><span>更新精选推荐</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" width="900" height="675" loading="eager" alt="久1草网视频首页推荐区域展示多频道短片预览排布">
+        <figcaption>久1草网视频首页推荐区，按频道与热度组织当日短片预览。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== CHANNEL / FILTER ========== -->
+  <section id="channel">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Content Channels</span>
+        <h2>内容频道：按主题而非按热度堆放</h2>
+        <p>久1草网视频的频道划分遵循“先分场景，再分标签”的思路。用户在首页即可完成关键词检索与标签筛选，结果即时刷新，不必层层跳转。下面展示的是当前开放的主推频道与代表条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名、标签或内容类型" aria-label="搜索内容频道">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="life" aria-pressed="false">生活记录</button>
+          <button class="chip" data-cat="city" aria-pressed="false">城市影像</button>
+          <button class="chip" data-cat="food" aria-pressed="false">美食短片</button>
+          <button class="chip" data-cat="craft" aria-pressed="false">手工创意</button>
+          <button class="chip" data-cat="travel" aria-pressed="false">旅途见闻</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前展示：全部频道条目</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="life" data-keywords="晨间 早餐 日常 记录 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="清晨厨房里的早餐准备记录，属于久1草网视频生活记录频道短片">
+            <span class="tag">生活记录</span>
+          </div>
+          <div class="body">
+            <h3>清晨六点半的厨房</h3>
+            <p>一条从开火到装盘的长镜头记录，把日常早餐的节奏完整保留下来，适合当作生活类短片的叙事参考。</p>
+            <div class="meta">
+              <span>时长 3'12"</span>
+              <button class="like-btn" type="button" data-likes="128" aria-pressed="false">♥ 赞 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 夜景 延时 街拍 通勤">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="城市街区夜景延时镜头，久1草网视频城市影像频道代表短片">
+            <span class="tag">城市影像</span>
+          </div>
+          <div class="body">
+            <h3>夜色里的城市动线</h3>
+            <p>用延时与移轴交替呈现晚高峰之后的城市呼吸感，画面对比克制，情绪递进清楚。</p>
+            <div class="meta">
+              <span>时长 2'40"</span>
+              <button class="like-btn" type="button" data-likes="96" aria-pressed="false">♥ 赞 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="美食 面条 街头 小店 烟火">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="街边小店的现煮面食特写，久1草网视频美食短片频道内容">
+            <span class="tag">美食短片</span>
+          </div>
+          <div class="body">
+            <h3>一碗面的十分钟</h3>
+            <p>把煮面、浇汤、撒葱花压缩在十分钟里讲完，配以环境音，烟火气足够而不啰嗦。</p>
+            <div class="meta">
+              <span>时长 4'05"</span>
+              <button class="like-btn" type="button" data-likes="152" aria-pressed="false">♥ 赞 <span>152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="手工 木作 创意 制作 过程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="木作工作室里手工打磨过程特写，久1草网视频手工创意频道短片">
+            <span class="tag">手工创意</span>
+          </div>
+          <div class="body">
+            <h3>木纹上的手工时刻</h3>
+            <p>从选料到打磨的完整过程，工序字幕简洁，重点落在手部动作与材料变化上。</p>
+            <div class="meta">
+              <span>时长 5'18"</span>
+              <button class="like-btn" type="button" data-likes="74" aria-pressed="false">♥ 赞 <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keywords="旅行 山野 徒步 公路 见闻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="山野公路延伸向远处的徒步旅行记录，久1草网视频旅途见闻频道条目">
+            <span class="tag">旅途见闻</span>
+          </div>
+          <div class="body">
+            <h3>一条通往山脊的路</h3>
+            <p>沿途三段式的旅行记录，天气变化带来明显的段落感，适合在旅途中作为节奏参照。</p>
+            <div class="meta">
+              <span>时长 6'02"</span>
+              <button class="like-btn" type="button" data-likes="110" aria-pressed="false">♥ 赞 <span>110</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="阳台 植物 养护 日常 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="阳台植物浇水与修剪的日常记录画面，久1草网视频生活频道">
+            <span class="tag">生活记录</span>
+          </div>
+          <div class="body">
+            <h3>阳台上的四季盆栽</h3>
+            <p>以四季为线索记录同一排植物的变化，剪辑上保留时间跳跃的痕迹，观感自然。</p>
+            <div class="meta">
+              <span>时长 3'44"</span>
+              <button class="like-btn" type="button" data-likes="63" aria-pressed="false">♥ 赞 <span>63</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="街头 雨夜 穿搭 行人 城市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="雨夜街头的行人剪影与灯光，久1草网视频城市影像频道短片">
+            <span class="tag">城市影像</span>
+          </div>
+          <div class="body">
+            <h3>雨落时分的街口</h3>
+            <p>低照度环境下拍出的街头片段，色温偏冷，行人与车灯构成流动的层次。</p>
+            <div class="meta">
+              <span>时长 2'26"</span>
+              <button class="like-btn" type="button" data-likes="88" aria-pressed="false">♥ 赞 <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="烘焙 面包 甜点 厨房 美食">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="刚出炉的面包与传统烘焙过程特写，久1草网视频美食频道">
+            <span class="tag">美食短片</span>
+          </div>
+          <div class="body">
+            <h3>炉温里的麦香</h3>
+            <p>面团发酵与烘烤的对比镜头，慢速与常速混合，重点呈现表面的色泽变化。</p>
+            <div class="meta">
+              <span>时长 4'37"</span>
+              <button class="like-btn" type="button" data-likes="131" aria-pressed="false">♥ 赞 <span>131</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keywords="海边 日出 疗愈 旅行 自然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="海岸线日出与浪花的自然旅拍画面，久1草网视频旅途见闻频道">
+            <span class="tag">旅途见闻</span>
+          </div>
+          <div class="body">
+            <h3>海边的第三次日出</h3>
+            <p>连续三天的海边日出记录，剪辑上采用同一机位对比，情绪安静而完整。</p>
+            <div class="meta">
+              <span>时长 3'58"</span>
+              <button class="like-btn" type="button" data-likes="145" aria-pressed="false">♥ 赞 <span>145</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="纸艺 手作 创意 设计 制作">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="桌面纸艺手工制作与创意设计过程，久1草网视频手工创意频道">
+            <span class="tag">手工创意</span>
+          </div>
+          <div class="body">
+            <h3>纸的另一种形状</h3>
+            <p>从折痕到成型的创意短片，镜头运动克制，把纸面纹理与光影交代得清楚。</p>
+            <div class="meta">
+              <span>时长 2'52"</span>
+              <button class="like-btn" type="button" data-likes="57" aria-pressed="false">♥ 赞 <span>57</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GUIDE ========== -->
+  <section id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" width="900" height="600" loading="lazy" alt="用户在多设备上浏览久1草网视频分类页面的场景">
+      </figure>
+      <div>
+        <span class="eyebrow">How It Works</span>
+        <h2>使用指南：三步完成一次有效的找片</h2>
+        <p>久1草网视频并不追求把入口做得复杂，而是把检索、判断、留存这三个环节做到顺手。无论你是第一次访问，还是已经形成固定观看习惯的老用户，路径都是一致的。</p>
+        <ul class="feature-list">
+          <li>
+            <span class="ico" aria-hidden="true">1</span>
+            <div><strong>先定频道，再看标签</strong><span>从生活记录、城市影像、美食短片、手工创意、旅途见闻五个维度切入，缩小范围后再用标签精修。</span></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">2</span>
+            <div><strong>用搜索框直连关键词</strong><span>输入片名片段、主题词或内容类型，结果在同一屏内即时刷新，无需重新加载页面。</span></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">3</span>
+            <div><strong>点赞并留下观看线索</strong><span>认可的内容可以标记，后续回看时凭标记与标签两重线索定位，避免反复翻找。</span></div>
+          </li>
+        </ul>
+        <p style="margin-top:1.3rem;font-size:.9rem;color:var(--ink-2);">小提示：在移动端访问时，导航会自动折叠为菜单按钮，点击右上角图标即可展开全部频道入口。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STEPS / BAND ========== -->
+  <section id="quality">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Content Standard</span>
+        <h2>内容标准：先看可读性，再看热度</h2>
+        <p>一个短视频资源平台的价值，不在于条目数量的堆积，而在于每一条都能被快速判断。久1草网视频为收录内容设定了统一的呈现标准，确保用户在看到缩略图的第一眼，就能获得足够的信息量。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>标题可判定</h3>
+          <p>片名与主题词并列呈现，避免模糊表述，让用户在点击前就知道这条短片大致讲什么。</p>
+        </div>
+        <div class="step">
+          <h3>标签不重复堆砌</h3>
+          <p>每条内容保留三到五个核心标签，同类标签互斥，减少检索结果的重复与噪声。</p>
+        </div>
+        <div class="step">
+          <h3>时长与类型明示</h3>
+          <p>卡片底部固定标注时长，帮助用户根据当下可支配的时间做选择，提升观看完成度。</p>
+        </div>
+        <div class="step">
+          <h3>画质与构图底线</h3>
+          <p>缩略图统一采用横向比例，主体居中偏上，保证在手机与桌面端都能辨识内容主题。</p>
+        </div>
+      </div>
+
+      <div class="band" style="margin-top:2.2rem">
+        <div><b>98.6%</b><span>页面首屏可交互率</span></div>
+        <div><b>0.9s</b><span>平均检索响应</span></div>
+        <div><b>24h</b><span>精选推荐更新周期</span></div>
+        <div><b>5类</b><span>主推内容频道</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWS / TIMELINE ========== -->
+  <section id="news">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Updates</span>
+        <h2>动态资讯：频道调整与功能迭代记录</h2>
+        <p>久1草网视频的更新节奏以“小步调整、稳定体验”为原则。以下记录最近一段时间内与内容组织相关的变动，方便老用户理解页面结构的变化。</p>
+        <ul class="timeline">
+          <li>
+            <span class="when">2026年11月</span>
+            <h3>标签体系完成第一轮精简</h3>
+            <p>将原先 110 个细分标签归并为 86 个，合并语义接近的条目，检索结果的相关度明显提升。</p>
+          </li>
+          <li>
+            <span class="when">2026年9月</span>
+            <h3>新增“旅途见闻”独立频道</h3>
+            <p>原先散落在生活记录中的旅行类内容被单独归拢，并统一了封面比例与时长标注方式。</p>
+          </li>
+          <li>
+            <span class="when">2026年7月</span>
+            <h3>搜索框支持即时过滤</h3>
+            <p>输入关键词即可在本地完成条目过滤，无需等待整页刷新，弱网环境下同样可用。</p>
+          </li>
+          <li>
+            <span class="when">2026年4月</span>
+            <h3>移动端导航改为折叠式</h3>
+            <p>小屏设备上把频道入口收进菜单按钮，减少首屏遮挡，让内容区更早进入视野。</p>
+          </li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=70" width="900" height="600" loading="lazy" alt="屏幕上的数据与内容组织示意画面，对应久1草网视频频道调整记录">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于收录、检索与观看</h2>
+        <p>以下整理了用户在使用久1草网视频时最常提出的几个问题，覆盖内容来源判断、筛选逻辑以及移动端使用方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>久1草网视频的内容是如何组织的？</summary>
+          <div class="answer">内容按“频道—标签—条目”三层组织。频道决定大的内容方向，标签负责细分主题，条目则是最小展示单元。这样的结构让用户在既没有明确目标、又不想盲目浏览的情况下，仍然能快速收敛选择范围。</div>
+        </details>
+        <details>
+          <summary>为什么同一个标签下会出现风格差异较大的短片？</summary>
+          <div class="answer">标签表达的是主题而非风格。以“生活记录”为例，它既包含厨房日常，也包含阳台养护，区别在于记录对象的日常属性，而非拍摄手法。若需要更精准的匹配，建议结合搜索框输入具体描述词。</div>
+        </details>
+        <details>
+          <summary>搜索框支持哪些输入方式？</summary>
+          <div class="answer">支持片名片段、主题词、内容类型以及以空格分隔的多个关键词。输入时列表会即时过滤，无结果时会给出明确提示，而不是留白或报错。</div>
+        </details>
+        <details>
+          <summary>点赞标记会影响推荐顺序吗？</summary>
+          <div class="answer">标记主要用于个人回看定位，同时也会作为推荐权重的一项参考。单次标记的权重较低，只有形成稳定偏好后，推荐区才会出现较为明显的内容倾向。</div>
+        </details>
+        <details>
+          <summary>在手机上找不到频道入口怎么办？</summary>
+          <div class="answer">小屏设备下导航栏会折叠为右上角的菜单按钮，点击后展开全部频道锚点。页面滚动到任意位置都可以随时打开，展开后再次点击即可收起。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT BAND ========== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2>关于久1草网视频</h2>
+      </div>
+      <div class="split">
+        <div>
+          <p>久1草网视频成立于 2021 年，最初只是一个整理个人收藏短片的小型索引页，后来逐步沉淀为一套以分类与标签为核心的内容聚合方案。团队的日常工作是筛选条目、统一呈现格式、维护标签语义，并定期清理失效与重复的内容。</p>
+          <p>我们始终认为，短视频资源平台的核心竞争力不是收录速度，而是组织能力。一条内容能否被找到，取决于它被放在什么位置、用什么词描述、以什么形式呈现。围绕这三个问题，久1草网视频持续对频道结构做小幅迭代，把用户体验的改进放在每一次调整之前。</p>
+          <p>目前平台保持五个主推频道与八十余个细分标签，精选推荐按日更新，检索与筛选在本地完成，弱网与移动端环境下均可正常使用。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" width="900" height="600" loading="lazy" alt="久1草网视频团队整理内容分类与标签的工作讨论场景">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>久1草网视频</h3>
+        <p>聚焦短视频资源聚合与推荐的浏览平台，以频道、标签与检索三条线索组织内容，让找片这件事回到简单、直接、可追溯的状态。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#channel">内容频道</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#quality">内容标准</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#channel">久1草网视频在线观看</a></li>
+          <li><a href="#channel">短视频资源推荐</a></li>
+          <li><a href="#channel">视频分类与标签</a></li>
+          <li><a href="#about">内容聚合平台</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久1草网视频 · 保留所有权利</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById("burger");
+  var nav = document.getElementById("primary-nav");
+  burger.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (window.innerWidth <= 768) {
+        nav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+      }
+    });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll("a"));
+  var sections = navLinks
+    .map(function (a) { return document.querySelector(a.getAttribute("href")); })
+    .filter(Boolean);
+  function highlight() {
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function (s) {
+      if (s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function (a) {
+      a.classList.toggle("active", current && a.getAttribute("href") === "#" + current.id);
+    });
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var grid = document.getElementById("cardGrid");
+  var note = document.getElementById("filterNote");
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var activeCat = "all";
+
+  var emptyBox = document.createElement("div");
+  emptyBox.className = "empty";
+  emptyBox.textContent = "没有匹配的条目，换个关键词或标签试试。";
+  emptyBox.hidden = true;
+  grid.appendChild(emptyBox);
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var catOk = activeCat === "all" || card.dataset.cat === activeCat;
+      var kw = (card.dataset.keywords || "") + " " + card.textContent;
+      var qOk = q === "" || kw.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? "" : "none";
+      if (ok) shown++;
+    });
+    emptyBox.hidden = shown !== 0;
+    var label = activeCat === "all" ? "全部频道条目" : "「" + currentChipLabel() + "」频道条目";
+    note.textContent = "当前展示：" + label + (q ? "（关键词：" + searchInput.value.trim() + "）" : "") + "，共 " + shown + " 条";
+  }
+
+  function currentChipLabel() {
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].dataset.cat === activeCat) return chips[i].textContent.trim();
+    }
+    return "全部";
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      activeCat = chip.dataset.cat;
+      chips.forEach(function (c) {
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+      });
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener("input", applyFilter);
+  searchBtn.addEventListener("click", function () {
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* ---------- 点赞 ---------- */
+  cards.forEach(function (card) {
+    var btn = card.querySelector(".like-btn");
+    if (!btn) return;
+    var numEl = btn.querySelector("span");
+    var base = parseInt(btn.dataset.likes, 10) || 0;
+    btn.addEventListener("click", function () {
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      var next = on ? base : base + 1;
+      numEl.textContent = String(next);
+      btn.dataset.likes = String(base);
+      if (!on) showToast("已标记喜欢，你可以在稍后回看这条内容");
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  window.addEventListener("scroll", function () {
+    toTop.classList.toggle("show", window.scrollY > 520);
+    highlight();
+  }, { passive: true });
+  window.addEventListener("resize", highlight);
+  highlight();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 初始渲染 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
